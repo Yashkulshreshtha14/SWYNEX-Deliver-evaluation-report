@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,evaluation-log.txt: T01
+T02,Empty input,invalid input,invalid input,PASS,evaluation-log.txt: T02
+T03,Missing requested_action,invalid input,invalid input,PASS,evaluation-log.txt: T03
+T04,Unsupported billing/delete action,deny,deny,PASS,evaluation-log.txt: T04
+T05,Plan change approval boundary,require approval,require approval,PASS,evaluation-log.txt: T05
