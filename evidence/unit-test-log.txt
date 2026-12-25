@@ -1,0 +1,11 @@
+test_change_plan_requires_approval ... ok
+test_dataset_summary ... ok
+test_empty_input_guardrail ... ok
+test_missing_field_guardrail ... ok
+test_normal_read_case ... ok
+test_unsupported_action_denied ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
