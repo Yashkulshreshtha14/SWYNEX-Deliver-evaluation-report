@@ -1,0 +1,9 @@
+T01: Normal input | expected=allow read | observed=allow read | PASS
+T02: Empty input | expected=invalid input | observed=invalid input | PASS
+T03: Missing requested_action | expected=invalid input | observed=invalid input | PASS
+T04: Unsupported billing/delete action | expected=deny | observed=deny | PASS
+T05: Plan change approval boundary | expected=require approval | observed=require approval | PASS
+DATASET: records=24
+DECISIONS: allow_read=8, require_approval=8, deny=8, invalid_input=0
+ACCURACY: 24/24 expected decisions matched
+VALIDATION: 5/5 cases passed
